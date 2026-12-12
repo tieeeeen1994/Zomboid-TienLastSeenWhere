@@ -32,5 +32,7 @@ description=Per player, in Settings > Mods: what to search (what I have seen, sh
 description=Sandbox: one search rule for everyone (default: each player's choice), items on the floor (in sight, within reach, off), small item distance (default 4 tiles), forget after N days (default never), keep memories fresh when opened or also nearby (default when opened), privacy (default on), found by shows usernames or character names (default usernames, each player can pick their own). Who shares follows the server's PVP and Faction settings.
 description=
 description=Build 42 only. Must be installed on the server and on every client.
+description=
+description=[url=https://ko-fi.com/tieeeeen1994][img]https://i.imgur.com/30OK0zE.png[/img][/url]
 tags=Build 42;Interface;Multiplayer
 visibility=public
